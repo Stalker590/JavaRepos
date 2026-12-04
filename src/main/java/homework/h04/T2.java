@@ -1,5 +1,6 @@
-package homework.h04;
-
-// advanced
-// https://leetcode.com/problems/integer-to-roman/
-public class T2 {}
+class Solution {
+    public int findComplement(int num) {
+        int mask = (Integer.highestOneBit(num) << 1) - 1;
+        return num ^ mask;
+    }
+}
